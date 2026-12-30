@@ -1,3 +1,5 @@
+![Pixel art of a tram crossing the Yarra River in Melbourne at sunrise](./melbourne.webp)
+
 # Hi, I’m Kith 👋
 
 I’m based in Melbourne, Australia. I’m getting back into coding by building small projects around everyday questions.
